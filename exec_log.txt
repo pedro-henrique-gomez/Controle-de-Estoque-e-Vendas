@@ -1,0 +1,5 @@
+Iniciando execucao do programa Banca no Ponto
+- Backend: node + express + prisma
+- Frontend: react
+- npm install backend em andamento...
+

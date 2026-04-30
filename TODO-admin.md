@@ -1,0 +1,1 @@
+# TODO: Admin Setup\n\n- [x] Edit auth.js MASTER_EMAIL = 'admin@gmail.com'\n- [ ] Registrar conta no app: http://localhost:3000/login\n- [ ] Testar AdminUsuarios page\n- [ ] (opcional) Reverter MASTER_EMAIL
